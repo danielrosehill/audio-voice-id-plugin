@@ -1,0 +1,32 @@
+{
+  "name": "audio-voice-id",
+  "description": "Speaker diarization, voice enrollment, and identification for audio files — builds a local voiceprint library with optional cloud replication.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Daniel Rosehill",
+    "email": "public@danielrosehill.com",
+    "url": "https://danielrosehill.com"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/danielrosehill/audio-voice-id-plugin",
+  "commands": [
+    "./commands/library/setup-voice-library.md",
+    "./commands/library/list-voices.md",
+    "./commands/library/rename-voice.md",
+    "./commands/library/delete-voice.md",
+    "./commands/library/sync-voice-library.md",
+    "./commands/install/install-diarization.md",
+    "./commands/diarization/diarize-audio.md",
+    "./commands/diarization/label-diarization.md",
+    "./commands/enroll/enroll-voice.md",
+    "./commands/enroll/enroll-from-diarization.md",
+    "./commands/identify/identify-voice.md"
+  ],
+  "keywords": [
+    "audio",
+    "speaker-diarization",
+    "voice-id",
+    "pyannote",
+    "speechbrain"
+  ]
+}

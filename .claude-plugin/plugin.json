@@ -1,7 +1,7 @@
 {
   "name": "audio-voice-id",
   "description": "Speaker diarization, voice enrollment, and identification for audio files — builds a local voiceprint library with optional cloud replication.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": {
     "name": "Daniel Rosehill",
     "email": "public@danielrosehill.com",

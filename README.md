@@ -42,3 +42,7 @@ Claude Code plugin for speaker diarization, voice enrollment, and identification
 - `ffmpeg`
 - Free Hugging Face account + token (for pyannote pipeline terms acceptance)
 - Optional: `rclone` for cloud sync
+
+## Complementary plugins
+
+- [`transcription-pipeline`](https://github.com/danielrosehill/Transcription-Pipeline): Transcription in stages: collect (local, Drive, S3, URL), preprocess (EQ, denoise, silence trim), transcribe…
